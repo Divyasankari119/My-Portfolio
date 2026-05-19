@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A simple OTP generator that creates one-time passwords for secure authentication.">
+    <title>otp -login</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body class="bg-light  align-items-center d-flex justify-content-center" style="height: 100vh;">
+    <div class="card shadow-lg p-3 otp-card" style="width: 30rem;">
+    <h1 class="text-center mt-5">OTP Generator</h1>
+
+
+    <!-- OTP Input -->
+    <div class="input mt-4">
+
+        <label for="otp">Enter OTP:</label>
+        <input type="text" class="form-control" id="otp"
+         placeholder="Enter your OTP"  pattern="[0-9]{6}" maxlength="6">
+    </div>
+
+    <!-- Action Buttons -->
+    <div class="d-flex gap-2 mt-2">
+    <button class="btn btn-primary  w-50" id="generateBtn">generate otp</button>
+    <button class="btn btn-success w-50" id="validateBtn"> validate otp</button>
+    </div>
+    <!-- Error Message -->
+    <div id="message" class="text-danger mt-2"></div>
+</div>
+
+
+
+<!-- modal -->
+
+
+
+<div class="modal fade" id="successModal">
+    <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h5>Success</h5>
+            </div>
+
+
+
+            <div class="modal-body text-center">
+                <h4>otp verified successfully!</h4>
+                <p>you can now proceed.</p>
+                <a href="dashboard.html">dashboard</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+ <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+   
+</body>
+</html>
